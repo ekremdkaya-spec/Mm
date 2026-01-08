@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bizim Hikayemiz ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff0f5;
+      color: #333;
+      text-align: center;
+    }
+    section {
+      padding: 30px 20px;
+    }
+    h1, h2 {
+      color: #c2185b;
+    }
+    .hero {
+      background: linear-gradient(to bottom, #ffb6c1, #fff0f5);
+      padding: 60px 20px;
+    }
+    .story {
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      max-width: 600px;
+      margin: auto;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+    .footer {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Ekrem ❤️ [Sevgilinin Adı]</h1>
+    <p>Bizim küçük ama çok güzel hikayemiz</p>
+  </section>
+
+  <section>
+    <h2>📖 Tanışma Hikayemiz</h2>
+    <div class="story">
+      <p>
+        Her şey [tanışma tarihi] günü başladı.
+        İlk karşılaştığımızda belki farkında değildik ama
+        o an hayatımın en güzel hikayesinin ilk satırıydı.
+      </p>
+      <p>
+        Zaman geçtikçe gülüşün, konuşman ve varlığın
+        hayatımın en güzel alışkanlığı oldu.
+        İyi ki varsın ❤️
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>📸 Fotoğraflarımız</h2>
+    <div class="gallery">
+      <img src="foto1.jpg">
+      <img src="foto2.jpg">
+      <img src="foto3.jpg">
+      <img src="foto4.jpg">
+    </div>
+  </section>
+
+  <section class="footer">
+    <p>Sonsuza kadar sen 🤍</p>
+  </section>
+
+</body>
+</html>
